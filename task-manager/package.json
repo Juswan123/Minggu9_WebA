@@ -1,0 +1,23 @@
+{
+  "name": "task-manager-cli",
+  "version": "1.0.0",
+  "description": "Aplikasi Task Manager berbasis CLI dengan penyimpanan JSON",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "add": "node index.js add",
+    "list": "node index.js list",
+    "help": "node index.js help"
+  },
+  "keywords": [
+    "task",
+    "manager",
+    "cli",
+    "todo"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
